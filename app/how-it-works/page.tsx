@@ -10,7 +10,7 @@ import { SectionEyebrow } from "@/components/SectionEyebrow";
 export const metadata: Metadata = {
   title: "What we do",
   description:
-    "Reduce the drag of hiring and scale capability with offshore team members backed by a managed operations backbone.",
+    "Cut the time and cost of hiring. TrustedOps finds, employs and supervises a dedicated specialist in the Philippines who works in your systems on the priorities you set.",
 };
 
 const stats = [
@@ -22,21 +22,21 @@ const stats = [
 
 const ownership = [
   {
-    title: "You lead the work",
+    title: "What you do",
     items: [
-      "Choose who joins your team",
-      "Set priorities and standards",
-      "Direct day-to-day delivery",
-      "Define success metrics",
+      "Set the priorities and standards for the work",
+      "Work alongside your specialist every day, in your own systems",
+      "Tell us your preferred candidate from the shortlist",
+      "Provide the accounts and licences they need to do the job",
     ],
   },
   {
-    title: "We run the backbone",
+    title: "What we do",
     items: [
-      "Talent acquisition + coordination",
-      "Contracts, payroll & HR admin",
-      "Equipment / access setup support",
-      "Operational hygiene (process, tooling, reporting)",
+      "Source, screen and skills-test candidates, and make the hire",
+      "Employ them: contract, payroll, statutory benefits and HR",
+      "Supervise them day to day through our Philippines team",
+      "Coordinate onboarding, equipment and system access",
     ],
   },
 ];
@@ -58,9 +58,9 @@ export default function HowItWorksPage() {
         }}
       >
         <p className="mt-5 text-base leading-relaxed text-brand-navy/70">
-          Hiring eats leadership time, attention and budget well beyond base salary. TrustedOps reduces the drag: we
-          recruit and stand up offshore team members in the Philippines, then put the operational foundation in place
-          so work keeps moving, standards stay high and both parties are set up for success.
+          Hiring eats leadership time, attention and budget well beyond base salary. TrustedOps takes that load off
+          you. We find, employ and supervise a dedicated specialist in the Philippines who works in your systems, on
+          your priorities, during your business day.
         </p>
       </PageHero>
 
