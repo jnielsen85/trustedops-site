@@ -1,27 +1,9 @@
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { Logo } from "@/components/Logo";
+import { MobileNav } from "@/components/MobileNav";
+import { navAfter, navBefore, roleCategories } from "@/lib/nav";
 import { cn } from "@/lib/utils";
-
-const navBefore = [
-  { href: "/", label: "Home" },
-  { href: "/how-it-works", label: "What we do" },
-];
-
-const navAfter = [
-  { href: "/pricing", label: "Pricing" },
-  { href: "/resources", label: "Resources" },
-  { href: "/about", label: "About" },
-];
-
-const roleCategories = [
-  { href: "/services/accounting-finance", label: "Accounting & Finance" },
-  { href: "/services/construction-services", label: "Construction Services" },
-  { href: "/services/creative-marketing", label: "Creative & Marketing" },
-  { href: "/services/admin-back-office", label: "Admin & Back Office" },
-  { href: "/services/real-estate", label: "Real Estate Support" },
-  { href: "/services/it-tech", label: "IT & Tech" },
-];
 
 export function SiteHeader({ className }: { className?: string }) {
   return (
@@ -100,12 +82,16 @@ export function SiteHeader({ className }: { className?: string }) {
           </Link>
         </nav>
 
-        <Link
-          href="/contact"
-          className="md:hidden rounded-full bg-brand-teal px-4 py-2 text-sm font-semibold text-white shadow-soft hover:opacity-95"
-        >
-          Contact Us
-        </Link>
+        <div className="flex items-center gap-2 md:hidden">
+          {/* Hidden on very narrow phones, where it would crowd the logo; the menu has its own Contact Us */}
+          <Link
+            href="/contact"
+            className="hidden whitespace-nowrap rounded-full bg-brand-teal px-4 py-2 text-sm font-semibold text-white shadow-soft hover:opacity-95 min-[360px]:inline-block"
+          >
+            Contact Us
+          </Link>
+          <MobileNav />
+        </div>
       </Container>
     </header>
   );
