@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-jakarta), Arial, sans-serif;
+  }
+}
+
 :root {
   color-scheme: light;
 }

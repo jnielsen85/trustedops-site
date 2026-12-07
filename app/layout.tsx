@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import "./tokens.css";
 import "react-international-phone/style.css";
@@ -7,7 +7,12 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["700", "800"],
+  variable: "--font-jakarta",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -21,14 +26,11 @@ export const metadata: Metadata = {
     description: "Build and run high-leverage offshore teams with a managed operations backbone.",
     type: "website",
   },
-  icons: {
-    icon: "/brand/favicon_32.png",
-  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.className}>
+    <html lang="en" className={`${inter.variable} ${jakarta.variable}`}>
       <body className={inter.className}>
         <SiteHeader />
         <main>{children}</main>

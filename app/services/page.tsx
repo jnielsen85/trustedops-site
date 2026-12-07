@@ -47,7 +47,7 @@ export default function ServicesPage() {
           {SERVICES.map((cat) => (
             <Link key={cat.slug} href={`/services/${cat.slug}`} className="group flex">
               <Card className="flex flex-1 flex-col transition-colors group-hover:border-brand-teal/50">
-                <h2 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-teal">
+                <h2 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-tealText">
                   {cat.name}
                 </h2>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-brand-navy/70">{cat.summary}</p>
@@ -61,7 +61,7 @@ export default function ServicesPage() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-4 text-sm font-semibold text-brand-teal">View roles →</div>
+                <div className="mt-4 text-sm font-semibold text-brand-tealText">View roles →</div>
               </Card>
             </Link>
           ))}

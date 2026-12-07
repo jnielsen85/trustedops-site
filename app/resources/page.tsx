@@ -48,14 +48,14 @@ function LinkRow({
       <Card className="flex flex-col gap-2 transition-colors group-hover:border-brand-teal/50 md:flex-row md:items-center md:justify-between">
         <div>
           {badge ? (
-            <div className="mb-2 inline-flex items-center rounded-full border border-brand-teal/30 px-2 py-0.5 text-[11px] font-bold tracking-widest text-brand-teal uppercase">
+            <div className="mb-2 inline-flex items-center rounded-full border border-brand-teal/30 px-2 py-0.5 text-[11px] font-bold tracking-widest text-brand-tealText uppercase">
               {badge}
             </div>
           ) : null}
-          <h3 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-teal">{title}</h3>
+          <h3 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-tealText">{title}</h3>
           <p className="mt-1 text-sm text-brand-navy/70">{description}</p>
         </div>
-        <div className="shrink-0 text-xs font-semibold tracking-widest text-brand-teal uppercase">{aside}</div>
+        <div className="shrink-0 text-xs font-semibold tracking-widest text-brand-tealText uppercase">{aside}</div>
       </Card>
     </Link>
   );

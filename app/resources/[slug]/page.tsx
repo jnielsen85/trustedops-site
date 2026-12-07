@@ -40,7 +40,7 @@ export default async function ResourcePostPage({ params }: { params: Promise<{ s
       >
         <p className="mt-3 text-base text-brand-navy/70">{post.frontmatter.description}</p>
 
-        <div className="mt-4 text-xs font-semibold tracking-widest text-brand-teal uppercase">
+        <div className="mt-4 text-xs font-semibold tracking-widest text-brand-tealText uppercase">
           {new Date(post.frontmatter.date).toLocaleDateString("en-AU", { year: "numeric", month: "long", day: "2-digit" })}
         </div>
 

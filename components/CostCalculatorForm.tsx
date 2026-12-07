@@ -407,7 +407,7 @@ function CostCalculator({ initial }: { initial: State }) {
                 <div>
                   <label className={fieldLabel}>
                     Mandatory entitlements
-                    <span className="ml-0.5 text-brand-teal">*</span>
+                    <span className="ml-0.5 text-brand-tealText">*</span>
                   </label>
                   <div className="flex items-center gap-1.5">
                     <input
@@ -441,7 +441,7 @@ function CostCalculator({ initial }: { initial: State }) {
 
               {/* TrustedOps Total */}
               <div className="mt-4 flex items-center justify-between rounded-xl px-4 py-3" style={{ backgroundColor: 'rgb(17 150 204 / 0.07)' }}>
-                <div className="text-sm font-semibold text-brand-teal">
+                <div className="text-sm font-semibold text-brand-tealText">
                   Fully-loaded monthly cost
                 </div>
                 <div className="text-2xl font-bold tracking-tight text-brand-teal">
@@ -464,7 +464,7 @@ function CostCalculator({ initial }: { initial: State }) {
               {/* Mandatory entitlements footnote */}
               <div className="mt-3 rounded-lg border border-brand-teal/15 bg-brand-teal/5 px-3 py-2.5">
                 <p className="text-xs leading-relaxed text-brand-navy/70">
-                  <span className="font-semibold text-brand-teal">*</span> Mandatory entitlements
+                  <span className="font-semibold text-brand-tealText">*</span> Mandatory entitlements
                   typically include: SSS employer contribution, PhilHealth employer contribution,
                   Pag-IBIG employer contribution, and standard allowances (internet / WFH).
                   Rates vary; 10% is a conservative estimate.
@@ -542,7 +542,7 @@ function CostCalculator({ initial }: { initial: State }) {
                 <div className="text-[11px] font-bold tracking-widest uppercase text-brand-navy/70">
                   TrustedOps · 12 months
                 </div>
-                <div className="mt-0.5 text-lg font-bold text-brand-teal">{fmtAUD(to.total * 12)}</div>
+                <div className="mt-0.5 text-lg font-bold text-brand-tealText">{fmtAUD(to.total * 12)}</div>
               </div>
             </div>
           </div>

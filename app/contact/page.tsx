@@ -52,7 +52,7 @@ export default async function ContactPage({
               href="https://calendar.app.google/efdm6a8CSfFjEXSdA"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center rounded-full border border-brand-teal px-6 py-3 text-sm font-semibold text-brand-teal hover:bg-brand-teal/5"
+              className="mt-4 inline-flex items-center justify-center rounded-full border border-brand-teal px-6 py-3 text-sm font-semibold text-brand-tealText hover:bg-brand-teal/5"
             >
               Book a 30-minute call
             </a>
