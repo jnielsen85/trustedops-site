@@ -52,7 +52,7 @@ export default function PricingPage() {
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
               <div className="flex items-center gap-2.5">
-                <div className="text-[11px] font-bold tracking-widest uppercase text-brand-teal">Standard</div>
+                <div className="text-[11px] font-bold tracking-widest uppercase text-brand-tealText">Standard</div>
                 <span className="rounded-full bg-brand-teal px-3 py-0.5 text-[10px] font-bold tracking-wide uppercase text-white">
                   Most popular
                 </span>
@@ -91,7 +91,7 @@ export default function PricingPage() {
               <span className="ml-1.5 text-sm text-brand-navy/60">/ quarter per person</span>
             </div>
             <div className="mt-1.5 text-xs text-brand-navy/60">~$750/mo · $9,000/yr per person</div>
-            <div className="mt-1 text-[11px] font-semibold text-brand-teal">10% multi-staff discount</div>
+            <div className="mt-1 text-[11px] font-semibold text-brand-tealText">10% multi-staff discount</div>
             <div className="my-4 border-t border-black/10" />
             <div className={cardLabel}>Annual plan</div>
             <div className="mt-1 text-sm font-semibold text-brand-navy">
@@ -158,7 +158,7 @@ export default function PricingPage() {
               </p>
               <p className="text-xs leading-relaxed text-brand-navy/60">
                 Multiple specialist searches?{' '}
-                <Link href="/contact" className="font-semibold text-brand-teal hover:underline">
+                <Link href="/contact" className="font-semibold text-brand-tealText hover:underline">
                   Contact us about bundled search pricing.
                 </Link>
               </p>

@@ -8,7 +8,7 @@ export function SectionEyebrow({
   className?: string;
 }) {
   return (
-    <div className={cn("text-xs font-semibold tracking-widest text-brand-teal uppercase", className)}>
+    <div className={cn("text-xs font-semibold tracking-widest text-brand-tealText uppercase", className)}>
       {children}
     </div>
   );

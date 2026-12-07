@@ -32,7 +32,7 @@ export function PageSection({
   return (
     <section id={id} className={cn("py-14 md:py-20", toneClasses[tone])}>
       <Container>
-        {eyebrow ? <SectionEyebrow>{eyebrow}</SectionEyebrow> : null}
+        {eyebrow ? <SectionEyebrow className={onNavy ? "text-brand-teal" : undefined}>{eyebrow}</SectionEyebrow> : null}
         {title ? (
           <h2
             className={cn(

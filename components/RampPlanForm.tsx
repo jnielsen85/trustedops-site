@@ -264,12 +264,7 @@ function RampPlan({ initial }: { initial: FormData }) {
       <div className="rounded-3xl border border-black/10 bg-white print:rounded-none print:border-0">
         {/* Print-only header: the site header is hidden when printing, so this brands the page */}
         <div className="hidden items-center gap-4 border-b-4 border-brand-teal px-6 py-5 print:flex">
-          <Image
-            src="/brand/trustedops_logo_horizontal_lockup_color.svg"
-            alt="TrustedOps"
-            width={264}
-            height={44}
-          />
+          <Image src="/brand/logo/trustedops-horizontal-colour.svg" alt="TrustedOps" width={207} height={44} />
           <div className="text-xl font-semibold tracking-tight text-brand-navy">30/60/90 Ramp Plan</div>
         </div>
 
@@ -386,7 +381,7 @@ function RampPlan({ initial }: { initial: FormData }) {
             <button
               type="button"
               onClick={addStakeholder}
-              className="mt-2 text-[12px] font-semibold text-brand-teal transition hover:text-brand-navy print:hidden"
+              className="mt-2 text-[12px] font-semibold text-brand-tealText transition hover:text-brand-navy print:hidden"
             >
               + Add stakeholder
             </button>
@@ -430,7 +425,7 @@ function RampPlan({ initial }: { initial: FormData }) {
             <button
               type="button"
               onClick={addKpi}
-              className="mt-2 text-[12px] font-semibold text-brand-teal transition hover:text-brand-navy print:hidden"
+              className="mt-2 text-[12px] font-semibold text-brand-tealText transition hover:text-brand-navy print:hidden"
             >
               + Add KPI
             </button>

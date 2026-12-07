@@ -132,7 +132,7 @@ export default function AboutPage() {
                 href="https://sprout.ph/thought-leadership/the-state-of-hr-in-bpo-2024/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-brand-teal underline underline-offset-2 hover:text-brand-navy"
+                className="font-medium text-brand-tealText underline underline-offset-2 hover:text-brand-navy"
               >
                 Sprout, State of HR in the BPO Industry 2024
               </a>
@@ -192,7 +192,7 @@ export default function AboutPage() {
             {founders.map((f) => (
               <Card key={f.name}>
                 <h3 className="text-lg font-bold text-brand-navy">{f.name}</h3>
-                <div className="mt-0.5 text-sm font-medium text-brand-teal">{f.role}</div>
+                <div className="mt-0.5 text-sm font-medium text-brand-tealText">{f.role}</div>
                 <div className="mt-4 space-y-3 text-sm leading-relaxed text-brand-navy/70">
                   {f.bio.map((para) => (
                     <p key={para.slice(0, 24)}>{para}</p>
