@@ -19,7 +19,7 @@ const included = [
   'HR administration',
   'Day-one readiness & onboarding support',
   'Ongoing operational support',
-  '6-month replacement guarantee on pool placements',
+  "Free replacement if you're not happy with your Specialist",
 ];
 
 // Small uppercase label used inside pricing cards
@@ -114,57 +114,26 @@ export default function PricingPage() {
             </Link>
           </Card>
         </div>
-
-        {/* Employment-only note */}
-        <p className="mt-6 text-sm text-brand-navy/60">
-          Already have someone in mind? We can take on employment only — covering contracts, payroll and compliance without
-          the recruitment. Same fee structure applies.
-        </p>
       </PageSection>
 
       {/* ── Recruitment ─────────────────────────────────────────────────────── */}
       <PageSection tone="grey" eyebrow="Recruitment" title="Finding the right person">
-        <div className="grid gap-5 lg:grid-cols-2">
-          {/* Talent Pool Access */}
-          <Card className="flex flex-col">
+        <Card className="lg:grid lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-10">
+          <div>
             <span className="inline-flex w-fit rounded-full bg-brand-teal/10 px-3 py-1 text-[11px] font-semibold text-brand-navy">
               Included
             </span>
-            <h3 className="mt-4 text-lg font-bold text-brand-navy">Standard roles</h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-brand-navy/70">
-              For roles across our six service categories — Accounting & Finance, Construction, Creative & Marketing,
-              Admin & Back Office, Real Estate, and IT & Tech — we present up to 3 pre-vetted candidates within
-              approximately 2 weeks, at no additional cost.
+            <h3 className="mt-4 text-lg font-bold text-brand-navy">Recruitment is included</h3>
+            <p className="mt-2 text-sm leading-relaxed text-brand-navy/70">
+              We find, screen and shortlist candidates for your role. You interview them and approve who&apos;s assigned
+              to your account. There&apos;s no recruitment fee on top of your monthly price, and you&apos;ll usually meet
+              candidates within about 2 weeks.
             </p>
-            <div className="mt-5 border-t border-black/10 pt-4 text-xs leading-relaxed text-brand-navy/60">
-              6-month replacement guarantee included. If the placement doesn&apos;t work out within 6 months, we
-              re-recruit at no charge.
-            </div>
-          </Card>
-
-          {/* Dedicated Search */}
-          <Card className="flex flex-col">
-            <span className="inline-flex w-fit rounded-full border border-black/10 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-brand-navy/70">
-              12.5% of first-year salary
-            </span>
-            <h3 className="mt-4 text-lg font-bold text-brand-navy">Specialist roles</h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-brand-navy/70">
-              For roles outside our standard categories, niche or senior positions, or where no suitable match is
-              found in our talent pool within the standard window, we run a dedicated search.
-            </p>
-            <div className="mt-5 space-y-2 border-t border-black/10 pt-4">
-              <p className="text-xs leading-relaxed text-brand-navy/60">
-                Fee split: 50% on offer accepted · 50% at 90-day retention milestone
-              </p>
-              <p className="text-xs leading-relaxed text-brand-navy/60">
-                Multiple specialist searches?{' '}
-                <Link href="/contact" className="font-semibold text-brand-tealText hover:underline">
-                  Contact us about bundled search pricing.
-                </Link>
-              </p>
-            </div>
-          </Card>
-        </div>
+          </div>
+          <div className="mt-5 border-t border-black/10 pt-4 text-xs leading-relaxed text-brand-navy/60 lg:mt-0 lg:flex lg:items-center lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0 lg:text-sm">
+            <p>Not happy with who&apos;s working on your account? Tell us and we&apos;ll find a replacement at no extra cost.</p>
+          </div>
+        </Card>
       </PageSection>
 
       <CtaBand secondary={{ label: 'Cost Calculator', href: '/resources/cost-calculator' }} />
