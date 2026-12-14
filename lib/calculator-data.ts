@@ -51,7 +51,7 @@ export const INITIAL = {
   selectedRole: 'Finance & Accounting::Accountant',
   // Australian Direct Hire
   au_salary: 82000,
-  au_super: 11.5,        // % mandatory superannuation
+  au_super: 12,          // % mandatory superannuation
   au_workersComp: 1.5,   // % workers compensation insurance
   au_leaveAccrual: 5.0,  // % leave entitlement accrual (annual, sick, LSL)
   au_equipment: 200,     // AUD/mo

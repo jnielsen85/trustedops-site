@@ -64,7 +64,7 @@ const rows: Row[] = [
     cells: {
       local: { value: "You run the recruitment" },
       contractor: { value: "Whoever's available, when they're available" },
-      trustedops: { value: "Interview up to 3 pre-vetted candidates and approve who's assigned" },
+      trustedops: { value: "Interview shortlisted candidates and approve who's assigned" },
     },
   },
   {
@@ -72,7 +72,7 @@ const rows: Row[] = [
     cells: {
       local: { value: "Start recruiting again" },
       contractor: { value: "Start searching again" },
-      trustedops: { value: "6-month replacement guarantee" },
+      trustedops: { value: "Free replacement, no new recruitment cost" },
     },
   },
   {

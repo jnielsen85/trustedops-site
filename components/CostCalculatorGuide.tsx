@@ -3,7 +3,7 @@ import { GuideBody, ToolGuide } from '@/components/ToolGuide';
 const PANELS = [
   {
     pill: 'Australian Direct Hire',
-    body: "Salary is just the starting point. You also pay 11.5% superannuation, workers compensation, leave entitlements (annual, sick, LSL accruals), plus payroll processing and equipment. The real cost is typically 20–25% above base.",
+    body: "Salary is just the starting point. You also pay 12% superannuation, workers compensation, leave entitlements (annual, sick, LSL accruals), plus payroll processing and equipment. The real cost is typically 20–25% above base.",
   },
   {
     pill: 'TrustedOps',

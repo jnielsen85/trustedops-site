@@ -13,7 +13,7 @@ const steps: Step[] = [
   },
   {
     title: "Match",
-    body: "Within ~2 weeks, interview up to 3 pre-vetted candidates and approve who's assigned.",
+    body: "Within ~2 weeks, interview shortlisted candidates and approve who's assigned.",
   },
   {
     title: "Onboard",

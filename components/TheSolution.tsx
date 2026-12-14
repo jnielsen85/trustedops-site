@@ -26,7 +26,7 @@ const cards: SolutionCard[] = [
       "Employment contracts, statutory benefits and Philippine labour law",
       "Day-to-day supervision by our Philippines team",
       "Payroll, HR administration and onboarding coordination",
-      "6-month replacement guarantee",
+      "Free replacement if you're not happy with your Specialist",
     ],
   },
 ];
