@@ -19,11 +19,13 @@ export const metadata: Metadata = {
     default: "TrustedOps — Better Talent Economics",
     template: "%s — TrustedOps",
   },
-  description: "TrustedOps helps you build and run high-leverage offshore teams with a managed operations backbone.",
+  description:
+    "Build a skilled team in the Philippines for a fraction of the cost of a local hire. We employ, pay and support them. You set the work and approve who's assigned.",
   metadataBase: new URL("https://trustedops.team"),
   openGraph: {
     title: "TrustedOps — Better Talent Economics",
-    description: "Build and run high-leverage offshore teams with a managed operations backbone.",
+    description:
+      "Skilled Philippines-based team members for a fraction of the cost of a local hire. We handle employment, payroll and support.",
     type: "website",
   },
 };
