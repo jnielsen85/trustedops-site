@@ -29,6 +29,15 @@ const tools = [
   },
 ];
 
+const guides = [
+  {
+    href: "/guides/hiring-offshore-guide.pdf",
+    title: "Hiring offshore: A practical guide for Australian businesses",
+    description:
+      "Why Australian businesses are building teams in the Philippines, what a local hire really costs, and how TrustedOps works. Four pages.",
+  },
+];
+
 /** A full-width clickable row card: title and description on the left, a teal label on the right. */
 function LinkRow({
   href,
@@ -36,27 +45,42 @@ function LinkRow({
   description,
   aside,
   badge,
+  download,
 }: {
   href: string;
   title: string;
   description: string;
   aside: string;
   badge?: string;
+  /** Link straight to a file (e.g. a PDF) and offer it as a download. */
+  download?: boolean;
 }) {
+  const card = (
+    <Card className="flex flex-col gap-2 transition-colors group-hover:border-brand-teal/50 md:flex-row md:items-center md:justify-between">
+      <div>
+        {badge ? (
+          <div className="mb-2 inline-flex items-center rounded-full border border-brand-teal/30 px-2 py-0.5 text-[11px] font-bold tracking-widest text-brand-tealText uppercase">
+            {badge}
+          </div>
+        ) : null}
+        <h3 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-tealText">{title}</h3>
+        <p className="mt-1 text-sm text-brand-navy/70">{description}</p>
+      </div>
+      <div className="shrink-0 text-xs font-semibold tracking-widest text-brand-tealText uppercase">{aside}</div>
+    </Card>
+  );
+
+  if (download) {
+    return (
+      <a href={href} download className="group block">
+        {card}
+      </a>
+    );
+  }
+
   return (
     <Link href={href} className="group block">
-      <Card className="flex flex-col gap-2 transition-colors group-hover:border-brand-teal/50 md:flex-row md:items-center md:justify-between">
-        <div>
-          {badge ? (
-            <div className="mb-2 inline-flex items-center rounded-full border border-brand-teal/30 px-2 py-0.5 text-[11px] font-bold tracking-widest text-brand-tealText uppercase">
-              {badge}
-            </div>
-          ) : null}
-          <h3 className="text-lg font-bold text-brand-navy transition-colors group-hover:text-brand-tealText">{title}</h3>
-          <p className="mt-1 text-sm text-brand-navy/70">{description}</p>
-        </div>
-        <div className="shrink-0 text-xs font-semibold tracking-widest text-brand-tealText uppercase">{aside}</div>
-      </Card>
+      {card}
     </Link>
   );
 }
@@ -71,6 +95,22 @@ export default async function ResourcesPage() {
           Guides, templates, and tools for building high-performance remote teams.
         </p>
       </PageHero>
+
+      <PageSection eyebrow="Guides" title="Free guides to download">
+        <div className="grid gap-5">
+          {guides.map((g) => (
+            <LinkRow
+              key={g.href}
+              href={g.href}
+              title={g.title}
+              description={g.description}
+              badge="PDF guide"
+              aside="Download ↓"
+              download
+            />
+          ))}
+        </div>
+      </PageSection>
 
       <PageSection tone="grey" eyebrow="Tools" title="Interactive tools & templates">
         <div className="grid gap-5">
